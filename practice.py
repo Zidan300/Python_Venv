@@ -1,5 +1,2 @@
-
-say = "Hello"
-
-for i in range(10):
-   print(say,"bitch")
+a = 3 +3
+print (a)
